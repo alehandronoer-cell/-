@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>TO THE MOON — ногтевая студия, Витебск</title>
+  <meta name="description" content="ТО THE MOON — премиальная ногтевая студия в Витебске. Маникюр, гель-лак, коррекция, моделирование, наращивание и снятие материала. Красота в деталях.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+</head>
+<body>
+
+  <div class="scroll-bg" id="scroll-bg"></div>
+
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <a href="index.html" class="logo" aria-label="Главная">
+        <img src="images/logo.png" alt="TO THE MOON" class="logo__img">
+        <span class="logo__text">TO THE MOON</span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#gallery">Работы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <a href="booking.html" class="btn btn_primary">Записаться</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню"></button>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero__inner container">
+      <div class="hero__text">
+        <span class="hero__badge">Ногтевая студия • Витебск</span>
+        <h1 class="hero__title">Красота в каждой детали</h1>
+        <p class="hero__subtitle">Идеальные ногти, безупречная форма и внимание к деталям. Создаём маникюр, который говорит о вас.</p>
+        <div class="hero__cta">
+          <a href="booking.html" class="btn btn_primary btn_full">Записаться</a>
+          <a href="#services" class="btn btn_outline btn_full">Посмотреть услуги</a>
+        </div>
+      </div>
+      <div class="hero__graphic">
+        <div class="hero__image hero__image_img">
+          <img src="images/primer 4.webp" alt="Работа студии" class="hero__photo">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section__header section__header_center">
+        <h2 class="section__title">Наши услуги</h2>
+        <p class="section__subtitle">Полный спектр ногтевого сервиса под ключ</p>
+      </div>
+      <div class="services__grid">
+        <article class="service__card service__card_reveal">
+          <div class="service__image service__image_img">
+            <img src="images/60 br.png" alt="Маникюр + гель лак" class="service__photo">
+          </div>
+          <div class="service__content">
+            <h3 class="service__title">Маникюр + гель лак</h3>
+            <div class="service__price">60 Br</div>
+            <p class="service__text">Стиль, качество, внимание к деталям. Покрытие, которое держит форму и блеск.</p>
+            <a href="booking.html" class="btn btn_outline btn_sm">Записаться</a>
+          </div>
+        </article>
+        <article class="service__card service__card_reveal">
+          <div class="service__image service__image_img">
+            <img src="images/40 br.png" alt="Маникюр классический" class="service__photo">
+          </div>
+          <div class="service__content">
+            <h3 class="service__title">Маникюр классический</h3>
+            <div class="service__price">40 Br</div>
+            <p class="service__text">Ухоженные руки, аккуратная кутикула, покраска в тон и комфорт до 4 недель.</p>
+            <a href="booking.html" class="btn btn_outline btn_sm">Записаться</a>
+          </div>
+        </article>
+        <article class="service__card service__card_reveal">
+          <div class="service__image service__image_img">
+            <img src="images/65 br.png" alt="Коррекция" class="service__photo">
+          </div>
+          <div class="service__content">
+            <h3 class="service__title">Коррекция</h3>
+            <div class="service__price">65 Br</div>
+            <p class="service__text">Идеальные ногти каждый день. Укрепление, коррекция формы, без сколов и отслоек.</p>
+            <a href="booking.html" class="btn btn_outline btn_sm">Записаться</a>
+          </div>
+        </article>
+        <article class="service__card service__card_reveal">
+          <div class="service__image service__image_img">
+            <img src="images/65 br 2mod.png" alt="Моделирование ногтей" class="service__photo">
+          </div>
+          <div class="service__content">
+            <h3 class="service__title">Моделирование ногтей</h3>
+            <div class="service__price">65 Br</div>
+            <p class="service__text">Прочные, изящные, идеально подчёркивающие ногти, о которых говорят о вас.</p>
+            <a href="booking.html" class="btn btn_outline btn_sm">Записаться</a>
+          </div>
+        </article>
+        <article class="service__card service__card_reveal">
+          <div class="service__image service__image_img">
+            <img src="images/80 br.png" alt="Наращивание ногтей" class="service__photo">
+          </div>
+          <div class="service__content">
+            <h3 class="service__title">Наращивание ногтей</h3>
+            <div class="service__price">80 Br</div>
+            <p class="service__text">Твои идеальные ногти — просто, красиво, с заботой о комфорте каждый день.</p>
+            <a href="booking.html" class="btn btn_outline btn_sm">Записаться</a>
+          </div>
+        </article>
+        <article class="service__card service__card_reveal">
+          <div class="service__image service__image_img">
+            <img src="images/15 br.png" alt="Снятие материала" class="service__photo">
+          </div>
+          <div class="service__content">
+            <h3 class="service__title">Снятие материала</h3>
+            <div class="service__price">15 Br</div>
+            <p class="service__text">Без последующего покрытия, бережно и аккуратно, с заботой о здоровье ногтей.</p>
+            <a href="booking.html" class="btn btn_outline btn_sm">Записаться</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section_dark" id="gallery">
+    <div class="container">
+      <div class="section__header section__header_center">
+        <h2 class="section__title">Наши работы</h2>
+        <p class="section__subtitle">Примеры выполненного маникюра в студии</p>
+      </div>
+      <div class="gallery__grid">
+        <div class="gallery__item gallery__item_hover">
+          <div class="gallery__image gallery__image_img">
+            <img src="images/primer 1.webp" alt="Работа 1" class="gallery__photo">
+          </div>
+          <div class="gallery__overlay">Маникюр + гель-лак</div>
+        </div>
+        <div class="gallery__item gallery__item_hover">
+          <div class="gallery__image gallery__image_img">
+            <img src="images/primer 2.webp" alt="Работа 2" class="gallery__photo">
+          </div>
+          <div class="gallery__overlay">Классический маникюр</div>
+        </div>
+        <div class="gallery__item gallery__item_hover">
+          <div class="gallery__image gallery__image_img">
+            <img src="images/primer 3.webp" alt="Работа 3" class="gallery__photo">
+          </div>
+          <div class="gallery__overlay">Коррекция ногтей</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contacts">
+    <div class="container contacts__inner">
+      <div class="contacts__info contacts__info_reveal reveal reveal-delay-1">
+        <h2 class="section__title">Контакты</h2>
+        <p class="contacts__item"><span class="contacts__label">Адрес</span>г. Витебск, центр города</p>
+        <p class="contacts__item"><span class="contacts__label">Телефон</span><a href="tel:+375297195438" class="contacts__tel">+375 (29) 719-54-38</a></p>
+        <p class="contacts__item"><span class="contacts__label">Режим работы</span>Ежедневно 09:00–21:00</p>
+        <a href="booking.html" class="btn btn_primary btn_full">Записаться онлайн</a>
+      </div>
+      <div class="contacts__map contacts__map_reveal reveal reveal-delay-2">
+        <a href="https://yandex.by/maps/154/vitebsk/?ll=30.198959%2C55.169126&mode=poi&poi%5Bpoint%5D=30.197025%2C55.169630&poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D224409644519&z=18" target="_blank" rel="noopener noreferrer" class="map__link">
+          <div class="map__inner">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2s4 8 11 8-11 8-11 8-11-8-11-8 4-8 11-8z"/><path d="M9 12l2 2 4-4"/><path d="M6 2H3"/><path d="M18 2h3"/><path d="M2 18h3"/><path d="M21 18h3"/></svg>
+            <div>
+              <span class="map__title">Открыть на Яндекс Картах</span>
+              <span class="map__subtitle">г. Витебск, центр</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer section section_dark">
+    <div class="container footer__inner footer__inner_reveal reveal reveal-delay-3">
+      <div class="footer__brand">
+        <img src="images/logo.png" alt="TO THE MOON" class="footer__logo-img">
+        <span class="logo__text">TO THE MOON</span>
+      </div>
+      <nav class="footer__nav">
+        <a href="#services">Услуги</a>
+        <a href="#gallery">Работы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <p class="footer__copy">TO THE MOON Nail studio. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Запись — TO THE MOON, ногтевая студия, Витебск</title>
+  <meta name="description" content="Запись на маникюр в студии TO THE MOON, Витебск. Оставьте имя и телефон, мы перезвоним в течение 10 минут.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+</head>
+<body>
+
+  <div class="scroll-bg" id="scroll-bg"></div>
+
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <a href="index.html" class="logo" aria-label="Главная">
+        <img src="images/logo.png" alt="TO THE MOON" class="logo__img">
+        <span class="logo__text">TO THE MOON</span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="index.html#services">Услуги</a></li>
+          <li><a href="index.html#gallery">Работы</a></li>
+          <li><a href="index.html#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню"></button>
+    </div>
+  </header>
+
+  <section class="section" style="padding: 100px 0;">
+    <div class="container">
+      <div class="section__header section__header_center">
+        <h2 class="section__title">Запись на маникюр</h2>
+        <p class="section__subtitle">Оставьте имя и телефон — мы перезвоним в течение 10 минут</p>
+      </div>
+
+      <div class="booking__wrapper">
+        <div class="booking__form__card reveal reveal-delay-1">
+          <form id="bookingForm" class="booking__form">
+            <div class="field field_check">
+              <label class="field__label">Как к вам обращаться?</label>
+              <input type="text" name="name" class="field__input" placeholder="Иванова Анна" required>
+            </div>
+            <div class="field field_check">
+              <label class="field__label">Телефон для связи</label>
+              <input type="tel" name="phone" class="field__input" placeholder="+375 (29) 123-45-67" pattern="\+375\s?\(?\d{2}\)?\s?\d{3}[-\s]?\d{2}[-\s]?\d{2}" required>
+            </div>
+            <div class="field field_check">
+              <label class="field__label">Услуга</label>
+              <select name="service" class="field__input field__select">
+                <option value="">Выберите услугу</option>
+                <option value="Маникюр + гель лак — 60 Br">Маникюр + гель лак — 60 Br</option>
+                <option value="Маникюр классический — 40 Br">Маникюр классический — 40 Br</option>
+                <option value="Коррекция — 65 Br">Коррекция — 65 Br</option>
+                <option value="Моделирование ногтей — 65 Br">Моделирование ногтей — 65 Br</option>
+                <option value="Наращивание ногтей — 80 Br">Наращивание ногтей — 80 Br</option>
+                <option value="Снятие материала — 15 Br">Снятие материала — 15 Br</option>
+              </select>
+            </div>
+            <div class="field field_check">
+              <label class="field__label">Комментарий (необязательно)</label>
+              <textarea name="comment" class="field__input field__textarea" rows="3" placeholder="Желаемая дата и время…"></textarea>
+            </div>
+            <!-- Honeypot поле для защиты от ботов -->
+            <div class="field honeypot">
+              <label class="field__label">Оставьте это поле пустым</label>
+              <input type="text" name="website" class="field__input" tabindex="-1" autocomplete="off">
+            </div>
+            <button type="submit" class="btn btn_primary btn_full" id="bookingSubmit">Отправить заявку</button>
+            <p class="booking__note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer section section_dark">
+    <div class="container footer__inner footer__inner_reveal reveal reveal-delay-3">
+      <div class="footer__brand">
+        <img src="images/logo.png" alt="TO THE MOON" class="footer__logo-img">
+        <span class="logo__text">TO THE MOON</span>
+      </div>
+      <nav class="footer__nav">
+        <a href="index.html#services">Услуги</a>
+        <a href="index.html#gallery">Работы</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+      <p class="footer__copy">TO THE MOON Nail studio. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="booking.js"></script>
+</body>
+</html>
